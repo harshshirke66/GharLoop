@@ -13,8 +13,6 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-437763?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Status](https://img.shields.io/badge/Scope-UI_%2F_Frontend_Prototype_Only-D97745?style=for-the-badge)](#%EF%B8%8F-prototype-scope--ui-only-disclaimer)
 
-*Built for **iQOO Hackathon 2026***
-
 </div>
 
 ---
@@ -193,6 +191,6 @@ npx expo start
 
 <div align="center">
 
-*GharLoop — Built with ❤️ for **iQOO Hackathon 2026** (UI / Frontend Prototype).*
+*GharLoop — Interactive UI / Frontend Prototype.*
 
 </div>
