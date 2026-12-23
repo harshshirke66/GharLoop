@@ -89,4 +89,12 @@ GharLoop/
    - Scan the QR code with **Expo Go** on Android or the Camera app on iOS.
    - Or press `a` for Android Emulator / `w` for Web.
 
-You can reset all demo changes back to the initial state anytime from **Profile → Reset to Demo Data**.
+---
+
+<div align="center">
+
+**GharLoop** — *Your home. Always in sync.*
+
+Made with React Native & Expo · Licensed under [MIT](./LICENSE)
+
+</div>
